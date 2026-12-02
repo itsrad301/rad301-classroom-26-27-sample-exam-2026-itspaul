@@ -1,0 +1,23 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-Sample_exam_MVC_App_2026-345410da-8837-47d7-9ba9-d57ccee8d226</UserSecretsId>
+  </PropertyGroup>
+
+    <ItemGroup>
+	  <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="9.0.20" />
+	  <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="9.0.20" />
+	<PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="9.0.20" />
+	<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.20" />
+	<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.20" />
+	  <PackageReference Include="Tracker" Version="1.0.7-beta" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Sample_exam_DataModel_2026\Sample_exam_DataModel_2026.csproj" />
+  </ItemGroup>
+
+</Project>

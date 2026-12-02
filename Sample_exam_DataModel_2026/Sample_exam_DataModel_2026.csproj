@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+    <ItemGroup>
+    <EmbeddedResource Include="Flights.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Passenger.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </EmbeddedResource>
+  </ItemGroup>
+	<ItemGroup>
+		<PackageReference Include="CsvHelper" Version="30.0.1" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="9.0.20" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="9.0.20" />
+		<PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="9.0.20	" />
+		<PackageReference Include="Tracker" Version="1.0.7-beta" />
+	</ItemGroup>
+</Project>

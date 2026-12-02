@@ -1,0 +1,6 @@
+﻿FlightID,FlightNumber,DepartureDate,Origin,Destination,Country,MaxSeats
+1,IT-001,12/12/2021,Dublin,Rome,Italy,110
+2,EN-002,23/01/2022,Dublin,London,England,110
+3,FR-001,04/01/2022,Dublin,Paris,France,120
+4,BE-001,05/01/2022,Dublin,Brussels,Belguim,88
+5,DU-001,24/01/2022,London,Dublin,Ireland,110
