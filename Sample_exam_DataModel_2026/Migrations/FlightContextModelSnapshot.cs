@@ -25,10 +25,7 @@ namespace Sample_exam_DataModel_2026.Migrations
             modelBuilder.Entity("Sample_exam_DataModel_2026.Flight", b =>
                 {
                     b.Property<int>("FlightID")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("FlightID"));
 
                     b.Property<string>("Country")
                         .HasColumnType("nvarchar(max)");
@@ -108,10 +105,7 @@ namespace Sample_exam_DataModel_2026.Migrations
             modelBuilder.Entity("Sample_exam_DataModel_2026.Passenger", b =>
                 {
                     b.Property<int>("PassengerID")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("PassengerID"));
 
                     b.Property<decimal>("BaggageCharge")
                         .HasColumnType("decimal(18,2)");

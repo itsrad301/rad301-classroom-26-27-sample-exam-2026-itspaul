@@ -32,6 +32,7 @@ namespace Sample_exam_DataModel_2026
             // Used when migrations and seeding are done from the class library project
             var myconnectionstring = "Data Source = (localdb)\\mssqllocaldb;Database=FlightDBS0000095;Trusted_Connection=True;";
             optionsBuilder.UseSqlServer(myconnectionstring)
+                
               .LogTo(Console.WriteLine,
                      new[] { DbLoggerCategory.Database.Command.Name },
                      LogLevel.Information).
