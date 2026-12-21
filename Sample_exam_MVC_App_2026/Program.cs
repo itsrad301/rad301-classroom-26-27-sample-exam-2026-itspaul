@@ -11,6 +11,8 @@ namespace Sample_exam_MVC_App_2026
         {
 
             var builder = WebApplication.CreateBuilder(args);
+            ActivityAPIClient.Track(StudentID: "S00000095", StudentName: "Paul Powell",
+            activityName: "Rad301 Mock Exam 2026", Task: "Exam Start");
 
             // Add services to the container.
             var connectionString = builder.Configuration.GetConnectionString("DefaultConnection") ?? throw new InvalidOperationException("Connection string 'DefaultConnection' not found.");
