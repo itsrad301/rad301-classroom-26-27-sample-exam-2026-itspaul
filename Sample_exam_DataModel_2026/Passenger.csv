@@ -1,4 +1,4 @@
-﻿PassangerID,Name,TicketType,TicketPrice,BaggageCharge,FlightNumber
+﻿PassengerID,Name,TicketType,TicketPrice,BaggageCharge,FlightNumber
 1,Fred Farnell,Economy, 51.83 , 30.00 ,2
 2,Tom Mc Manus,First Class, 127.00 , 10.00 ,2
 3,Bill Trimble,First Class, 140.00 , 10.00 ,3
