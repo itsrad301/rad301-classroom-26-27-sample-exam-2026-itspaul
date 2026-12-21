@@ -51,10 +51,17 @@ namespace Sample_exam_MVC_App_2026.Data.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "0a19d826-01bf-4b90-b5ad-2921ec2efef3",
-                            ConcurrencyStamp = "b4e53dee-6823-4f2c-a5f3-98eb0f1fce59",
+                            Id = "b3388246-c54f-4c2b-935f-bda5b663d2d0",
+                            ConcurrencyStamp = "f24b6c2b-db3c-4f35-92c3-97ec3e5081ea",
                             Name = "FlightDesk",
                             NormalizedName = "FLIGHTDESK"
+                        },
+                        new
+                        {
+                            Id = "1ad07bd5-2aab-4b8f-96a7-330490562fdc",
+                            ConcurrencyStamp = "332034c5-c3de-480a-b6b5-5e47cd85d252",
+                            Name = "Employee",
+                            NormalizedName = "EMPLOYEE"
                         });
                 });
 
@@ -150,18 +157,33 @@ namespace Sample_exam_MVC_App_2026.Data.Migrations
                     b.HasData(
                         new
                         {
-                            Id = "bd36125c-a904-41b6-ad36-00b67b6d73e3",
+                            Id = "6b36debf-c71c-46ca-937a-ded843e6f3e0",
                             AccessFailedCount = 0,
-                            ConcurrencyStamp = "0690a132-27e9-429d-9624-05a0b79a345a",
+                            ConcurrencyStamp = "2579040b-65e8-4069-a69b-b4de2713247a",
                             Email = "paul.powell@atu.ie",
                             EmailConfirmed = true,
                             LockoutEnabled = false,
                             NormalizedUserName = "PAUL.POWELL@ATU.IE",
-                            PasswordHash = "AQAAAAIAAYagAAAAEBlrtfE9gF6QWmzeOpGT0V/dqstyTAJ5M7IOMwT7DeBm5EFbxCbLcWCsgQpoZK1MMw==",
+                            PasswordHash = "AQAAAAIAAYagAAAAEM5TQflHl9qlXi9BDhdhLtXqCBEq4/BuYD4XQVa7+mtVSwNZSNBKsqg7rLsY6mXzVg==",
                             PhoneNumberConfirmed = false,
-                            SecurityStamp = "ac5991bb-64f1-4a41-87f4-e18227f2dd0e",
+                            SecurityStamp = "beeccf71-0bf5-4a60-84b9-403f38b52ffc",
                             TwoFactorEnabled = false,
                             UserName = "paul.powell@atu.ie"
+                        },
+                        new
+                        {
+                            Id = "32a27224-705f-4577-8a82-1fbaf46d1292",
+                            AccessFailedCount = 0,
+                            ConcurrencyStamp = "924a5d81-70a1-4203-8ddf-3c67fd840272",
+                            Email = "bill.bloggs@atu.ie",
+                            EmailConfirmed = true,
+                            LockoutEnabled = false,
+                            NormalizedUserName = "BILL.BLOGGS@ATU.IE",
+                            PasswordHash = "AQAAAAIAAYagAAAAEFy6npEDfSHZKkGsHcUzRu33p5/37not5SMg3YbbWEEaLrZsZ/Ie7+Xjx+vABz1iZA==",
+                            PhoneNumberConfirmed = false,
+                            SecurityStamp = "50d99912-e61d-406b-b54f-097ba405e3dd",
+                            TwoFactorEnabled = false,
+                            UserName = "bill.bloggs@atu.ie"
                         });
                 });
 
@@ -231,8 +253,18 @@ namespace Sample_exam_MVC_App_2026.Data.Migrations
                     b.HasData(
                         new
                         {
-                            UserId = "bd36125c-a904-41b6-ad36-00b67b6d73e3",
-                            RoleId = "0a19d826-01bf-4b90-b5ad-2921ec2efef3"
+                            UserId = "6b36debf-c71c-46ca-937a-ded843e6f3e0",
+                            RoleId = "b3388246-c54f-4c2b-935f-bda5b663d2d0"
+                        },
+                        new
+                        {
+                            UserId = "6b36debf-c71c-46ca-937a-ded843e6f3e0",
+                            RoleId = "1ad07bd5-2aab-4b8f-96a7-330490562fdc"
+                        },
+                        new
+                        {
+                            UserId = "32a27224-705f-4577-8a82-1fbaf46d1292",
+                            RoleId = "1ad07bd5-2aab-4b8f-96a7-330490562fdc"
                         });
                 });
 
