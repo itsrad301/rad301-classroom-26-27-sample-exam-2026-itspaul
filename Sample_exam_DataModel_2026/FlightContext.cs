@@ -21,7 +21,7 @@ namespace Sample_exam_DataModel_2026
         {
             
         }
-
+        // Used when adding as a service in the MVC project and when migrations are done from the MVC project 
         public FlightContext(DbContextOptions<FlightContext> options) : base(options)
         {
 
