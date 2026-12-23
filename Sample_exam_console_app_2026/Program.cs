@@ -23,7 +23,7 @@ namespace Sample_exam_console_app_2026
             CultureInfo.CurrentUICulture = new CultureInfo("en-IE");
 
             int FlightID = 1;
-            //list_passengers(FlightID);
+            list_passengers(FlightID);
 
             list_flight_revenue();
 

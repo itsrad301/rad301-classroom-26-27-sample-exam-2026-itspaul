@@ -11,12 +11,11 @@ namespace Sample_exam_MVC_App_2026.Data
         {
         }
         // Based on Week 09 Lab code for seeding a user and role into the database for testing purposes.
-        // Migrations 00000000000000_CreateIdentitySchema.cs will need to be applied to the database for this to work. 
+        // an initial migration  will need to be applied to the database for this to work. 
         // And a migration added for this data seeding to be applied to the database.
         // using add-migration -Context ApplicationDbContext Data-user-role-added as there are two contexts
         // in the project and you need to specify which one to use for the migration.
         // followed by update-database -Context ApplicationDbContext to apply the migration to the database.
-
         // the following code sets up two users and two roles in the database for testing purposes.
         // The first user is assigned to both roles, the second user is assigned to the Employee role only.
         // The users in roles are seeded using the IdentityUserRole entity which is the join table between the IdentityUser and IdentityRole entities.
