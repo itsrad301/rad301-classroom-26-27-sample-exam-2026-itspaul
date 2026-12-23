@@ -1,3 +1,4 @@
 This is a public solution to the Sample Exam 2026. Please Fork it and then Clone it down to your local machines. There will be a link to accompanying video posted here in a bit. 
-Note: the best way to see the changes in the code (as indicated in the Video) is to go through the Commits for each part of the exam. I have also included an extra task in the last few commits
-at the end which is relevant to the exam in January.
+Note: the best way to see the changes in the code (as indicated in the Video) is to go through the Commits for each part of the exam. I have also included an extra task in the last few commits at the end which is relevant to the exam in January.
+Here is the [Link]([url](https://atlantictu.sharepoint.com/:v:/r/sites/Staff-Rad3012026/Shared%20Documents/Week%2012%20Sample%20Exam%20and%20CA%20submission%20details/Sample%20Exam%202026%20run%20through.mp4?d=wc6b48249e20a4ecbbf94d1444c949a07&csf=1&web=1&e=HQLrfI)) to the First Video on Teams for the 4 tasks as per the Sample Exam.
+Here is a [Link]([url](https://atlantictu.sharepoint.com/:v:/r/sites/Staff-Rad3012026/Shared%20Documents/Week%2012%20Sample%20Exam%20and%20CA%20submission%20details/Sample%20Exam%202026%20Additional%20Task.mp4?d=wa1a2bcc924714167a7706679a7b73b86&csf=1&web=1&e=hRfdgE)) to the additional task video
